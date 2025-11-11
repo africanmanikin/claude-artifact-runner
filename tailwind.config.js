@@ -51,6 +51,29 @@ module.exports = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        // Brand colors for partnership landing
+        brand: {
+          teal: {
+            DEFAULT: "#136670",
+            dark: "#4FD1C5",
+          },
+          coral: {
+            DEFAULT: "#E5856B",
+            dark: "#FBB6B1",
+          },
+          navy: {
+            DEFAULT: "#0F3A64",
+            dark: "#A0AEC0",
+          },
+          cream: {
+            DEFAULT: "#F2E8D5",
+            dark: "#0E1726",
+          },
+          gold: {
+            DEFAULT: "#E6B325",
+            dark: "#FBBF24",
+          },
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
